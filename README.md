@@ -115,7 +115,7 @@ NetApp-CIA/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/cbarnes547/NetApp-C.I.A..git NetApp-CIA
+   git clone https://github.com/cbarnes547/NetApp-CIA.git
    cd NetApp-CIA
    ```
 2. Create a virtual environment:
