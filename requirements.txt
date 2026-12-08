@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+chardet
+langdetect
+langcodes
+language_data
+magika
